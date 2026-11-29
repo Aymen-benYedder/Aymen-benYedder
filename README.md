@@ -1,45 +1,144 @@
-![👋 Hi, my name is Aymen ben Yedder](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
+::: {align="center"}
+`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=2500&pause=1000&color=39FF88&center=true&vCenter=true&width=700&lines=AYMEN+BEN+YEDDER;FULL-STACK+DEVELOPER+%2F+DEVOPS+ENGINEER;BUILDING+SYSTEMS.+AUTOMATING+OPERATIONS.;FROM+CODE+TO+PRODUCTION." alt="Terminal introduction" />`{=html}
 
-![Profile views](https://komarev.com/ghpvc/?username=Aymen-benYedder&label=Profile%20views&color=0e75b6&style=flat)
+`<br/>`{=html}
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, my name is Aymen ben Yedder
-      </h1>
-    </summary>
-  </ul>
-</div>
+`<img src="https://komarev.com/ghpvc/?username=Aymen-benYedder&style=flat-square&color=39ff88&label=PROFILE+ACCESS" alt="Profile views" />`{=html}
+:::root@aymen:~# whoami
+NAME="Aymen ben Yedder"
+ROLE="Full-Stack Developer & DevOps Engineer"
+EXPERIENCE="7+ years in IT"
+SPECIALIZATION="Restaurant Technology & Infrastructure"
+LOCATION="Tunisia"
 
-**<h3 align="left">Connect with me:</h3>** 
-<p align="left"><a href="https://www.linkedin.com/in/aymen-ben-yedder-130a522bb" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/Aymen-benYedder" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=plastic&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://twitter.com/aymen_benYedder" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=plastic&logo=X&logoColor=white" height="28" style="margin-right: 4px"></a></p>
+MISSION="Build reliable software. Automate infrastructure.
+         Ship faster. Keep production stable."
 
- **<h3 align="left">🚀 DevOps Expert | Automating CI/CD Pipelines & Maximizing Server Efficiency for Scalable Solutions</h3>**
+STATUS="OPEN_TO_OPPORTUNITIES"
+I build both the applications and the infrastructure behind them.
 
-**<h3 align="left">Rapid Fire</h3>**
+My experience combines full-stack engineering, production Linux
+administration, CI/CD automation and technical leadership. I've worked
+on restaurant technology platforms, real-time analytics, payment and
+delivery integrations, and production deployments.
 
-- 💼 I'm currently working on: **💻 Developing a new e-commerce platform using React and Node.js**
-- 🌱 I'm currently learning: **📚 Exploring Zustand**
-- 💬 Ask me about: **💡 JavaScript, React, Node.js, MongoDB, and RESTful APIs**
-- ⚡ Fun fact: **🎢 I once debugged a issue while on a roller coaster!**
+From technical specifications to production operations, I understand
+the entire delivery lifecycle.
+root@aymen:~# cat /var/log/experience.log
+[01] Alizeth Digital
+DevOps Engineer & Full-Stack Developer
+March 2024 — September 2026
+- Developed Makseb Statistics, a real-time sales analytics
+  dashboard serving 150+ restaurant locations using React, Vite,
+  Node.js and Express.
+- Implemented real-time ticket updates through WebSockets, integrating
+  Ramacaisse POS and Eatorder API data.
+- Delivered complete Stripe Connect and Uber Direct
+  integrations for a food ordering platform.
+- Engineered GitHub Actions CI/CD pipelines deploying Docker
+  containers directly to Linux VPS servers.
+- Increased deployment frequency from 1 release per week to 4--7
+  releases per week.
+- Administered 3 production VPS servers with NGINX, SSL/TLS, SSH
+  hardening, Fail2Ban, Prometheus and Grafana.
+- Automated backup and rollback procedures.
+[02] DevCom
+Technical Lead --- Web & Infrastructure
+March 2022 — March 2024
+- Led the technical launch of Eatorder, a food ordering platform
+  supporting delivery, takeaway and dine-in.
+- Defined technical specifications, estimated resources and
+  coordinated teams of up to 5 developers (approximately 9 developers
+  over two years).
+- Built the Eatorder frontend and CI/CD pipeline.
+- Designed and maintained VPS infrastructure using NGINX, PM2, Docker
+  and self-hosted MongoDB.
+- Implemented monitoring with Prometheus and Grafana, including
+  automated backups and rollback scripts.
+- Handled Tier-3 technical escalations for Ramacaisse POS across
+  500+ devices, covering operating system failures, data
+  corruption, networking and printer firmware.
+[03] CB Audit & Conseil
+IT Support Technician
+October 2018 — October 2021
+- Provided IT support for a financial auditing firm.
+- Managed firewall rules, network security, user authentication and
+  routine backups.
+root@aymen:~# ls -lah /projects
+  PROJECT                 DESCRIPTION             TECHNOLOGIES
+  Facturation Tunisie Electronic invoicing    React, Node.js, Docker,
+SaaS with TEIF support  PostgreSQL
 
- **<h3 align="left">Skills</h3>**
+  Riskvision          Workplace safety        React, Node.js, Docker,
+management application  NGINX
 
-<div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: left;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=jenkins" height="32" alt="Jenkins" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=gcp" height="32" alt="GCP" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=aws" height="32" alt="AWS" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=kubernetes" height="32" alt="Kubernetes" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=docker" height="32" alt="Docker" style="margin-right: 4px"> <img src="https://img.shields.io/badge/JavaScript-F7DF1C?logo=javascript&logoColor=white" height="32" alt="JavaScript" style="margin-right: 4px"> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="32" alt="React" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Node.js-8CC84B?logo=node.js&logoColor=white" height="32" alt="Node.js" style="margin-right: 4px"> <img src="https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white" height="32" alt="MongoDB" style="margin-right: 4px"> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="32" alt="MySQL" style="margin-right: 4px"></div>
+  ComptaCRM           Client management       Node.js, PostgreSQL,
+platform for accounting SSL/TLS
+firms                   
+Anvil               Cross-platform          Rust, Tauri
+restaurant POS (in
+development)
+root@aymen:~# ./system-stack.sh
+INFRASTRUCTURE & DEVOPS
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,bash,githubactions,grafana,prometheus,cloudflare" alt="Infrastructure technologies" />{=html}
+BACKEND & DATABASE
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,redis" alt="Backend technologies" />{=html}
+FRONTEND & DEVELOPMENT
+<img src="https://skillicons.dev/icons?i=javascript,react,vite,tailwind,html,css" alt="Frontend technologies" />{=html}
+TESTING & ENGINEERING
+<img src="https://skillicons.dev/icons?i=jest,cypress,rust,git" alt="Testing and engineering technologies" />{=html}
 
- **<h3 align="left">GitHub Stats</h3>**
+Additional experience: REST APIs, WebSockets, Docker Compose, PM2,
+SSL/TLS, Fail2Ban, Sentry, Stripe Connect, Uber Direct, message queues,
+automated backups and rollbacks.
+root@aymen:~# ./system-monitor.sh
+::: {align="center"}
+`<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aymen-benYedder&show_icons=true&hide_border=true&bg_color=080d0a&title_color=39ff88&icon_color=39ff88&text_color=c9d1d9&include_all_commits=true" />`{=html}
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Aymen-benYedder&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=Aymen-benYedder&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D&mode=daily&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&card_height=200" alt="GitHub streak Card" />
-</p>
+`<img width="49%" src="https://streak-stats.demolab.com?user=Aymen-benYedder&hide_border=true&background=080d0a&ring=39ff88&fire=ffb347&currStreakLabel=39ff88&sideLabels=c9d1d9&currStreakNum=39ff88&sideNums=39ff88&dates=8b949e" />`{=html}
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=Aymen-benYedder&theme=react&hide_title=false&layout=compact&langs_count=6&hide_progress=false&card_width=400" alt="GitHub top-langs Card" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-benYedder&repo=Bubble&bg_color=35%2C2dd4bf%2C784BA0%2C2B86C5&show_owner=true&title_color=fff&text_color=fff&icon_color=fff" alt="GitHub repo-card Card" />
-</p>
+`<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aymen-benYedder&layout=compact&hide_border=true&bg_color=080d0a&title_color=39ff88&text_color=c9d1d9&langs_count=8" />`{=html}
+:::root@aymen:~# cat qualifications.txt
+CERTIFICATIONS & ACHIEVEMENTS
+- HackerRank --- SQL (Advanced)
+- HackerRank --- REST API
+- HackerRank --- Problem Solving
+- AWS Knowledge --- Serverless Badge
+EDUCATION
+- Master's in Media Engineering --- ISAMM, Manouba
+- Bachelor's in Computer Science --- ISAMM, Manouba
+LANGUAGES
 
- **<h3 align="left">Support Me</h3>**
+  LANGUAGE   PROFICIENCY
+  Arabic     Native
+English    Advanced
+French     Fluent
+root@aymen:~# establish_connection
+::: {align="center"}
+`<a href="https://linkedin.com/in/aymenby">`{=html}
+`<img src="https://img.shields.io/badge/LINKEDIN-39FF88?style=for-the-badge&logo=linkedin&logoColor=080d0a" alt="LinkedIn" />`{=html}
+`</a>`{=html} `<a href="https://github.com/Aymen-benYedder">`{=html}
+`<img src="https://img.shields.io/badge/GITHUB-39FF88?style=for-the-badge&logo=github&logoColor=080d0a" alt="GitHub" />`{=html}
+`</a>`{=html} `<a href="https://aymen.benyedder.top">`{=html}
+`<img src="https://img.shields.io/badge/PORTFOLIO-39FF88?style=for-the-badge&logo=firefoxbrowser&logoColor=080d0a" alt="Portfolio" />`{=html}
+`</a>`{=html} `<a href="mailto:aymen@benyedder.top">`{=html}
+`<img src="https://img.shields.io/badge/EMAIL-39FF88?style=for-the-badge&logo=gmail&logoColor=080d0a" alt="Email" />`{=html}
+`</a>`{=html}
 
-<p align="left"><a href="https://ko-fi.com/sushil_" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-343B45?logo=kofi&logoColor=Black" height="36" style="margin-right: 4px"></a></p>
+`<br/>`{=html}`<br/>`{=html}
+
+``` text
++--------------------------------------------------+
+|                                                  |
+|  BUILD IT. AUTOMATE IT. DEPLOY IT.               |
+|                                                  |
+|  Reliable systems are engineered, not assumed.  |
+|                                                  |
++--------------------------------------------------+
+```
+
+**END OF TRANSMISSION**
+
+`<sub>`{=html}AYMEN BEN YEDDER // FULL-STACK & DEVOPS
+ENGINEERING`</sub>`{=html}
+:::
